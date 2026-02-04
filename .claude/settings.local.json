@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv add rich)",
+      "Bash(pip --version)",
+      "Bash(pip install rich)",
+      "Bash(python acp_client.py --help)",
+      "Bash(pip install acp-sdk)",
+      "Bash(python acp_client.py --topic \"Test Topic\" --export)"
+    ]
+  }
+}
